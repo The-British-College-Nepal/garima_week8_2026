@@ -3,7 +3,6 @@ package sorting;
 
 import java.util.ArrayList;
 import java.util.Collections;
-import java.util.Comparator;
 import java.util.List;
 
 /**
@@ -47,16 +46,22 @@ public class Census {
         return countPeople() - countMales();
     }
 
+    // Sort by age in ascending order
     public void sortOnAge() {
-        // TODO (Issue #2)
+        people.sort((p1, p2) ->
+                Integer.compare(p1.getAge(), p2.getAge()));
     }
 
+    // Sort by height in ascending order
     public void sortOnHeight() {
-        // TODO (Issue #2)
+        people.sort((p1, p2) ->
+                Integer.compare(p1.getHeight(), p2.getHeight()));
     }
 
+    // Sort by gender using Boolean.compare
     public void sortOnGender() {
-        // TODO (Issue #2)
+        people.sort((p1, p2) ->
+                Boolean.compare(p1.isMale(), p2.isMale()));
     }
 
     @Override
